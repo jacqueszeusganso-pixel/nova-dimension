@@ -1,0 +1,2 @@
+Deposez ici vos photos 'Dans les coulisses' (coulisse1.jpg, coulisse2.jpg, ...).
+Elles remplacent automatiquement les photos par defaut, dans l'ordre du nom.
